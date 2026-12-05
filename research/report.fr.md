@@ -1,122 +1,127 @@
 ---
-title: "Note 币安人生 : 币安人生 is a one-year winner against Bitcoin, while still pinned under its 200-day average"
-description: "As of 2026-12-04 11:55 UTC, 币安人生 is about $0.440 with mcap $440.18M, rank 98. Buy score 5.1/10, hold / wait."
-date: 2026-12-04
+title: "Note 币安人生 : 币安人生 is outrunning Bitcoin over 30 days, while still pinned under its 200-day average"
+description: "As of 2026-12-05 05:00 UTC, 币安人生 is about $0.470 with mcap $469.52M, rank 96. Buy score 5.3/10, hold / wait."
+date: 2026-12-05
 ticker: 币安人生
-score: 5.1
+score: 5.3
 tags:
   - Meme
-conclusion: "The tension in 币安人生 (BinanceLife) (币安人生) is clear: on one side a one-year winner against Bitcoin (+299% vs BTC over 1y), on the other still pinned under its 200-day average (20% under the 200-day). Buy score 5.1 / 10 (hold / wait): Bull and bear evidence on 币安人生 roughly cancel; it belongs on a watchlist until the key numbers pick a side."
+conclusion: "Bottom line on 币安人生 (BinanceLife) (币安人生): outrunning Bitcoin over 30 days (+34.5% vs BTC over 30d), while at the same time still pinned under its 200-day average (15% under the 200-day). Buy score 5.3 / 10 (hold / wait): No bet on 币安人生 yet; we watch the triggers listed below first."
 ---
 
 ## Conclusion
 
-Published 4 Dec 2026 (Perth time) | data as of 2026-12-04 11:55 UTC
+Published 5 Dec 2026 (Perth time) | data as of 2026-12-05 05:00 UTC
 
-The tension in 币安人生 (BinanceLife) (币安人生) is clear: on one side a one-year winner against Bitcoin (+299% vs BTC over 1y), on the other still pinned under its 200-day average (20% under the 200-day).
+Bottom line on 币安人生 (BinanceLife) (币安人生): outrunning Bitcoin over 30 days (+34.5% vs BTC over 30d), while at the same time still pinned under its 200-day average (15% under the 200-day).
 
-Elsewhere, on supply 币安人生 is holding circulating supply nearly flat for a year (supply +0%/yr), and on the tape it is outrunning Bitcoin over 30 days (+19.3% vs BTC over 30d).
+Two more points worth noting: 币安人生 is holding circulating supply nearly flat for a year (supply +0%/yr); it is also a one-year winner against Bitcoin (+341% vs BTC over 1y).
 
-**Buy score 5.1 / 10 (hold / wait):** Bull and bear evidence on 币安人生 roughly cancel; it belongs on a watchlist until the key numbers pick a side.
+**Buy score 5.3 / 10 (hold / wait):** No bet on 币安人生 yet; we watch the triggers listed below first.
 
-## Instantané (2026-12-04)
+## Instantané (2026-12-05)
 
 | Metric | Value | Source |
 | --- | --- | --- |
-| Price | $0.440 | CoinGecko |
-| Mcap / FDV | $440.18M / $440.18M | CoinGecko |
-| Rank | #98 | CoinGecko |
-| 24h volume / turnover | $4.96M / 1.1% | CoinGecko |
-| 7d / 30d / 1y | -3.4% / -15.3% / +254.1% | CoinGecko |
-| 30d vs BTC | +19.3% | 计算 / calc |
-| From ATH | -51% ($0.894, 2026-06-07) | CoinGecko |
-| vs 200-day average | -20% | CoinGecko 365d |
-| 30d vol / 90d max drawdown | 80% / -30% | CoinGecko 365d |
+| Price | $0.470 | CoinGecko |
+| Mcap / FDV | $469.52M / $469.52M | CoinGecko |
+| Rank | #96 | CoinGecko |
+| 24h volume / turnover | $10.31M / 2.2% | CoinGecko |
+| 7d / 30d / 1y | +1.6% / -10.2% / +289.1% | CoinGecko |
+| 30d vs BTC | +34.5% | 计算 / calc |
+| From ATH | -47% ($0.894, 2026-06-07) | CoinGecko |
+| vs 200-day average | -15% | CoinGecko 365d |
+| 30d vol / 90d max drawdown | 81% / -30% | CoinGecko 365d |
 | Circ / total / max | 1.00B / 1.00B / 1.00B | CoinGecko |
 | 1y circulating change | +0.0% | CoinGecko 365d |
 | Headlines naming it, 30d | 0 | RSS / Google News |
-| Fear & Greed | 6 (Extreme Fear) | alternative.me |
-| Community bullish votes | 25% | CoinGecko |
+| Fear & Greed | 9 (Extreme Fear) | alternative.me |
+| Community bullish votes | 0% | CoinGecko |
 
-Snapshot taken 2026-12-04 11:55 UTC. Only data actually fetched is listed; missing metrics are left out.
+Snapshot taken 2026-12-05 05:00 UTC. Only data actually fetched is listed; missing metrics are left out.
 
-## Market structure: a one-year winner against Bitcoin
+## Market structure: outrunning Bitcoin over 30 days
 
-Over twelve months 币安人生 is +254.1% against Bitcoin's -45.2%, far ahead by +299%. Outperformance of that size means the market has re-rated 币安人生's story. Benchmarked to Bitcoin, 币安人生 gained an extra +19.3% over 30 days (-15.3% vs -34.6%). Bitcoin beta does not explain that excess on 币安人生.
+Benchmarked to Bitcoin, 币安人生 gained an extra +34.5% over 30 days (-10.2% vs -44.7%). Bitcoin beta does not explain that excess on 币安人生. 币安人生 is +289.1% over a year vs Bitcoin -51.8%. 币安人生 holders sit on fat gains; the thing to watch is profit-taking, not a lack of bids.
 
-At $0.440, 币安人生 is still 20% short of the 200-day and 9% under the 50-day; it is in a downtrend, and bottom-fishing costs time.
+The sector's 98 names have a 30-day median of -37.5%; 币安人生 is -10.2%, ahead by +27.3%. The in-sector alpha sits with 币安人生.
 
-For positioning: 币安人生's tape is helping; going with it is easier than fighting it.
+At $0.470, 币安人生 trails its 200-day by 15% and 2% under the 50-day. Trend followers will not buy 币安人生 here; support comes mainly from contrarian money.
+
+Our read: On the tape, 币安人生 carries both "outrunning Bitcoin over 30 days" and "still pinned under its 200-day average"; what matters is which one breaks first.
 
 ## Narrative and seat: riding a hot narrative
 
-By category, 币安人生 sits in Meme, Chinese Meme, ecosystems BNB Chain Ecosystem. The sector helps too: 币安人生's peers show a 30-day median / cap-weighted ex-self change of -26.7% / -26.5%, ahead of Bitcoin's -34.6%.
+By category, 币安人生 sits in Meme, Chinese Meme, ecosystems BNB Chain Ecosystem. 币安人生's sector shows a 30-day median / cap-weighted ex-self change of -37.5% / -37.8% vs Bitcoin -44.7%: the story is in demand.
 
-For positioning: The narrative is a tailwind for 币安人生.
+Our read: The narrative is a tailwind for 币安人生.
+
+## KOL angle: consolidating high, both sides have a case
+
+**Mood readings:** market mood behind 币安人生: Fear & Greed 9 (Extreme Fear), 30-day average 16; 币安人生 is not in CoinGecko's top-15 trending; CoinGecko community votes on 币安人生 are 0% bullish; 币安人生 sits on about 2K CoinGecko watchlists.
+
+**The crowd:** a coin that is +289% in a year never lacks attention; 币安人生's -10% sideways month lets both sides talk: accumulation to some, distribution to others.
+
+**Contrarian:** the louder it gets, the harder it is to ignore that 币安人生 is still pinned under its 200-day average (15% under the 200-day). Prices pushed by mood get pulled back by numbers like this first, and 币安人生 is no exception.
+
+**Thermometer:** Fear & Greed is only 9; the market is fearful, and 币安人生's price already embeds some pessimism.
+
+**Levels traders watch:** 200-day average $0.552, 50-day $0.482, 90-day range $0.427–$0.608; until 币安人生 reclaims the 200-day, rallies are likely to be sold.
 
 ## Token and supply: holding circulating supply nearly flat for a year
 
-On CoinGecko's count, 币安人生's circulating supply moved only about +0% in a year, +0.0% in the last 90 days. 币安人生's supply is stable, so price moves are essentially demand moves.
+币安人生's circulating supply changed about +0% in a year, +0.0% in the last 90 days, close to no new dilution.
 
-币安人生's circulating cap $440.18M and FDV $440.18M nearly coincide (about 100% float). Little unlock supply hangs over 币安人生; supply is not the main issue.
+About 100% of 币安人生 already circulates (cap $469.52M, FDV $469.52M); price is plain supply and demand, not an unlock calendar.
 
-For positioning: 币安人生's supply structure is clean, with no obvious dilution pressure.
+Our read: Supply is a plus for 币安人生.
 
 ## News flow: no headlines naming it in 30 days
 
 In the last 30 days neither the main crypto outlets nor Google News carried a headline naming 币安人生; with a blank news flow, price is driven more by flows and mood.
 
-For positioning: 币安人生's coverage is mostly routine and not enough to change the call.
+Our read: The news flow has no directional effect on 币安人生.
 
-## KOL angle: consolidating high, both sides have a case
+## Valuation vs peers: worth about 27% of sector leader SHIB
 
-- **Mood:** market mood behind 币安人生: Fear & Greed 6 (Extreme Fear), 30-day average 17; CoinGecko's top-15 trending list does not include 币安人生; 25% of CoinGecko voters are bullish on 币安人生; about 2K users have 币安人生 on a watchlist.
-- **The crowd:** 币安人生 is +254% over a year and -15% over 30 days, consolidating after a big run. Early 币安人生 holders weigh taking profits, new buyers wait for a dip; chatter is loud but split.
-- **Contrarian:** the louder it gets, the harder it is to ignore that 币安人生 is still pinned under its 200-day average (20% under the 200-day). Prices pushed by mood get pulled back by numbers like this first, and 币安人生 is no exception.
-- **Thermometer:** Fear & Greed is only 6; the market is fearful, and 币安人生's price already embeds some pessimism.
-- **Levels traders watch:** 200-day average $0.552, 50-day $0.482, 90-day range $0.427–$0.608; 币安人生 has to get back above the 200-day before trend money reconsiders it.
-
-## Valuation vs peers: worth about 22% of sector leader SHIB
-
-Next to sector leader SHIB ($2.01B), 币安人生 is about 22% of its size; 币安人生 ranks #5 by cap among 98 filtered sector tokens. The valuation gap between 币安人生 and the leader is the market's vote on market share.
+Next to sector leader SHIB ($1.75B), 币安人生 is about 27% of its size; 币安人生 ranks #5 by cap among 98 filtered sector tokens. The valuation gap between 币安人生 and the leader is the market's vote on market share.
 
 | Token | Mcap | 30d | Turnover |
 | --- | --- | --- | --- |
-| SHIB | $2.01B | -26.7% | 3.7% |
-| **币安人生** | $440.18M | -15.3% | 1.1% |
-| PENGU | $241.84M | -46.5% | 29.9% |
-| TRUMP | $236.62M | -45.9% | 96.3% |
-| BONK | $174.82M | -34.9% | 16.1% |
+| SHIB | $1.75B | -37.4% | 5.4% |
+| PEPE | $1.17B | -44.4% | 52.4% |
+| **币安人生** | $469.52M | -10.2% | 2.2% |
+| TRUMP | $214.27M | -42.5% | 80.4% |
+| PENGU | $213.77M | -53.4% | 45.7% |
 
-币安人生's peers come from CoinGecko's "Meme" list, core sector projects first and the rest by market-cap distance; peers of very different size are a directional reference only.
+Peer set: from CoinGecko's "Meme" list, core sector names first, then the rest by market-cap distance from 币安人生; where sizes differ widely, read direction, not multiples.
 
-For positioning: On valuation 币安人生 shows no obvious mispricing; fundamentals and flows decide.
+Our read: 币安人生 lacks comparable cash-flow multiples, so valuation falls back on market structure.
 
 ## Catalyseurs et risques
 
 ### Possible catalysts
 
-- Market Fear & Greed is 6, in fear; a mood recovery is itself a catalyst for 币安人生.
-- 币安人生 leads its sector by +11% over 30 days; momentum inside a sector tends to persist.
+- Fear & Greed is low at 9; when mood warms, high-beta names like 币安人生 benefit first.
+- In-sector money is concentrating on 币安人生 (30-day lead over the sector +27%).
 
 ### Main risks
 
-- 币安人生's absolute volume is about $4.96M a day; institutional size cannot move without moving price.
-- Meme risk: 币安人生's price is almost purely attention, with no protocol cash flow underneath.
+- 币安人生 is a meme asset; when attention moves on, there is no fundamental floor.
 - Macro and policy: tighter liquidity or a regulatory turn hits all crypto at once, 币安人生 included.
 
-**Triggers that would flip our 币安人生 view:** 币安人生 reclaiming the 200-day ($0.552), 30-day strength vs Bitcoin (now +19%) flipping.
+**Triggers that would flip our 币安人生 view:** 币安人生 reclaiming the 200-day ($0.552), 30-day strength vs Bitcoin (now +35%) flipping.
 
-## Score d’achat 5.1 / 10
+## Score d’achat 5.3 / 10
 
 | Factor | Weight | Score | Basis |
 | --- | ---: | ---: | --- |
-| Market structure & trend | 30% | 4.8 | -20% vs 200d; +19% vs BTC 30d; turnover 1.1% |
+| Market structure & trend | 30% | 5.4 | -15% vs 200d; +35% vs BTC 30d; turnover 2.2% |
 | Tokenomics & supply | 15% | 7.5 | float 100%; supply +0%/yr |
-| Relative valuation | 10% | 5.0 | -51% from ATH, no like-for-like peer multiple |
-| Sentiment, news & KOL | 25% | 4.6 | F&G 6; votes 25% bullish; data diverges from mood |
-| Risk (higher = safer) | 20% | 4.5 | vol 80%; only $4.96M daily volume; no protocol cash flow |
-| **Total** | **100%** | **5.1** | **hold / wait** |
+| Relative valuation | 10% | 5.0 | -47% from ATH, no like-for-like peer multiple |
+| Sentiment, news & KOL | 25% | 4.6 | F&G 9; votes 0% bullish; data diverges from mood |
+| Risk (higher = safer) | 20% | 4.7 | vol 81%; no protocol cash flow |
+| **Total** | **100%** | **5.3** | **hold / wait** |
 
 Scale: each factor 1–10, weighted; 6.5+ cautious watch, 5.0–6.4 hold / wait, below 5.0 avoid. This coin is a meme coin with no protocol cash flow, so market structure and sentiment weigh most.
 
@@ -128,8 +133,8 @@ Scale: each factor 1–10, weighted; 6.5+ cautious watch, 5.0–6.4 hold / wait,
 - CoinGecko trending search
 - Headlines: CoinDesk / Cointelegraph / The Block / Decrypt / CryptoSlate RSS + Google News search
 - DefiLlama hacks database
-- as of 2026-12-04 11:55 UTC
+- as of 2026-12-05 05:00 UTC
 
 ## Avertissement
 
-Written by DRLabs from public data for research and discussion. **Not investment, financial or legal advice, and not an offer.** Crypto can cause partial or total loss. The 5.1/10 buy score is a subjective reading of public data. Full terms: [About DRLabs](../../about.html#disclaimer). **For reference only; invest rationally.**
+Written by DRLabs from public data for research and discussion. **Not investment, financial or legal advice, and not an offer.** Crypto can cause partial or total loss. The 5.3/10 buy score is a subjective reading of public data. Full terms: [About DRLabs](../../about.html#disclaimer). **For reference only; invest rationally.**
